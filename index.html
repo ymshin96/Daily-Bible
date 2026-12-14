@@ -8,7 +8,24 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="매일 성경 읽기" />
-  <title>매일 성경 읽기 - 사랑으로 하나되는 광천교구 ❤️</title>
+  <title>매일 성경 읽기 - 광주교회 광천교구</title>
+
+  <!-- 카카오톡 인앱 브라우저 접속 시 사용자 기본 외부 브라우저 자동 전환 -->
+  <script>
+    (function () {
+      var ua = navigator.userAgent.toLowerCase();
+      var targetUrl = location.href;
+
+      if (ua.indexOf('kakaotalk') !== -1) {
+        if (/android/i.test(ua)) {
+          var cleanUrl = targetUrl.replace(/^https?:\/\//i, '');
+          location.href = 'intent://' + cleanUrl + '#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;end';
+        } else if (/iphone|ipad|ipod/i.test(ua)) {
+          location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(targetUrl);
+        }
+      }
+    })();
+  </script>
 
   <!-- 카카오톡 / SNS 링크 공유 미리보기 (Open Graph) -->
   <meta property="og:type" content="website" />
@@ -167,7 +184,7 @@
           매일 성경 읽기
         </h1>
         <p class="text-[12px] lg:text-[13px] font-medium text-slate-500 dark:text-slate-400 mt-0.5 whitespace-nowrap">
-          주의 사랑으로 함께하는 광천교구❤️ 1년 성경 읽기표
+          광주교회 광천교구 · 1년 성경 읽기표
         </p>
       </div>
 
