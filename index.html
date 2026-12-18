@@ -67,16 +67,16 @@
     }
   </script>
   <style>
-    /* 기본 유동 스케일링 (모바일 한 줄 정렬 최적화 및 PC 비율 조정) */
+    /* 기본 유동 스케일링 (모바일 가독성 강화 및 PC 비율 조정) */
     html {
       font-family: 'Noto Sans KR', sans-serif;
-      font-size: 15px;
+      font-size: 16.5px;
       -webkit-tap-highlight-color: transparent;
     }
 
     @media (min-width: 768px) {
       html {
-        font-size: clamp(14px, 0.3vw + 12.5px, 15.5px);
+        font-size: clamp(15px, 0.3vw + 13px, 16px);
       }
     }
 
@@ -180,10 +180,10 @@
     <!-- 상단 헤더 영역 -->
     <header class="flex items-center justify-between gap-2 mb-3.5 sm:mb-5">
       <div class="min-w-0">
-        <h1 class="text-[20px] lg:text-[23px] font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight whitespace-nowrap">
+        <h1 class="text-[22px] lg:text-[24px] font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight whitespace-nowrap">
           매일 성경 읽기
         </h1>
-        <p class="text-[12px] lg:text-[13px] font-medium text-slate-500 dark:text-slate-400 mt-0.5 whitespace-nowrap">
+        <p class="text-[13.5px] lg:text-[14px] font-medium text-slate-500 dark:text-slate-400 mt-0.5 whitespace-nowrap">
           광주교회 광천교구 · 1년 성경 읽기표
         </p>
       </div>
@@ -287,9 +287,9 @@
         </button>
       </div>
 
-      <!-- 암송 본문 텍스트 (모바일 14.5px / PC 15.5px) -->
+      <!-- 암송 본문 텍스트 (모바일 16px / PC 16.5px) -->
       <div class="mt-3 px-1.5 lg:px-6 text-left lg:text-center">
-        <p id="verseText" class="text-[14.5px] lg:text-[15.5px] leading-[1.65] font-medium text-slate-800 dark:text-slate-100 break-keep">
+        <p id="verseText" class="text-[16px] lg:text-[16.5px] leading-[1.7] font-medium text-slate-800 dark:text-slate-100 break-keep">
           <span class="verse-num">22</span>너희는 유혹의 욕심을 따라 썩어져 가는 구습을 좇는 옛 사람을 벗어 버리고 <span class="verse-num">23</span>오직 심령으로 새롭게 되어 <span class="verse-num">24</span>하나님을 따라 의와 진리의 거룩함으로 지으심을 받은 새 사람을 입으라
         </p>
       </div>
@@ -359,12 +359,12 @@
           <div class="col-span-6 flex justify-center">
             <div
               id="currentReadingBox"
-              class="today-box w-full max-w-[200px] min-h-[88px] lg:min-h-[104px] rounded-2xl px-3 py-3 flex flex-col items-center justify-center text-center shadow-inner transition-colors"
+              class="today-box w-full max-w-[220px] min-h-[96px] lg:min-h-[112px] rounded-2xl px-3 py-3 flex flex-col items-center justify-center text-center shadow-inner transition-colors"
             >
-              <div id="currentTopReading" class="text-[20px] lg:text-[23px] font-extrabold tracking-tight leading-snug whitespace-nowrap">
+              <div id="currentTopReading" class="text-[22px] lg:text-[24px] font-extrabold tracking-tight leading-snug whitespace-nowrap">
                 단1~3
               </div>
-              <div id="currentBottomReading" class="text-[20px] lg:text-[23px] font-extrabold tracking-tight leading-snug mt-0.5 whitespace-nowrap">
+              <div id="currentBottomReading" class="text-[22px] lg:text-[24px] font-extrabold tracking-tight leading-snug mt-0.5 whitespace-nowrap">
                 계17~18
               </div>
             </div>
@@ -1184,12 +1184,12 @@
 
         const rowBtn = document.createElement('button');
         rowBtn.type = 'button';
-        rowBtn.className = 'w-full flex items-center justify-between gap-2 px-4 sm:px-5 py-3 lg:py-[0.95rem] text-left hover:bg-slate-50/90 dark:hover:bg-[#1C253D] transition-colors cursor-pointer whitespace-nowrap';
+        rowBtn.className = 'w-full flex items-center justify-between gap-2 px-4 sm:px-5 py-3.5 lg:py-[1rem] text-left hover:bg-slate-50/90 dark:hover:bg-[#1C253D] transition-colors cursor-pointer whitespace-nowrap';
         rowBtn.innerHTML = `
-          <span class="text-[13.5px] lg:text-[14.5px] font-extrabold ${dateColorClass} shrink-0">
+          <span class="text-[15px] lg:text-[15.5px] font-extrabold ${dateColorClass} shrink-0">
             ${fDay} (${fDowName})
           </span>
-          <span class="text-[13.5px] lg:text-[14.5px] font-bold text-slate-800 dark:text-slate-100 tracking-tight truncate">
+          <span class="text-[15px] lg:text-[15.5px] font-bold text-slate-800 dark:text-slate-100 tracking-tight truncate">
             ${readingSummary}
           </span>
         `;
@@ -1297,7 +1297,7 @@
               <span>${isThisPlaying ? '⏹ 정지' : '🔊 듣기'}</span>
             </button>
           </div>
-          <p class="text-[13.5px] lg:text-[14.5px] leading-[1.65] font-medium text-slate-800 dark:text-slate-100 break-keep">
+          <p class="text-[15.5px] lg:text-[16px] leading-[1.7] font-medium text-slate-800 dark:text-slate-100 break-keep">
             ${item.text}
           </p>
         `;
